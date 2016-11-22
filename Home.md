@@ -8,7 +8,7 @@
 ### 1.3 Plug-in overview
 ### 1.4 Example files
 
-## 2. Structural validation
+## 2. [Structural validation](https://github.com/CecilieBrandt/K2Engineering/wiki/Structural-validation)
 
 ### 2.1 Tension
 ### 2.2 Pretension
