@@ -1,7 +1,7 @@
 
 ![](https://github.com/CecilieBrandt/K2Engineering/blob/master/images/K2Engineering.png)
 
-## 1. Getting started with K2Engineering
+## 1. [Getting started with K2Engineering](https://github.com/CecilieBrandt/K2Engineering/wiki/Getting-started-with-K2Engineering)
 
 ### 1.1 Introduction
 ### 1.2 Installation and dependencies
