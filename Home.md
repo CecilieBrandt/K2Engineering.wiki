@@ -3,7 +3,7 @@
 
 ## 1. [Getting started with K2Engineering](https://github.com/CecilieBrandt/K2Engineering/wiki/Getting-started-with-K2Engineering)
 
-### 1.1 Introduction
+### 1.1 What is K2Engineering?
 ### 1.2 Installation and dependencies
 ### 1.3 Plug-in overview
 ### 1.4 Example files
