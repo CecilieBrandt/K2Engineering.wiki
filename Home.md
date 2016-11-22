@@ -18,7 +18,7 @@
 ### 2.6 Frame
 ### 2.7 Arch
 
-## 3. Learning resources
+## 3. [Learning resources](https://github.com/CecilieBrandt/K2Engineering/wiki/Learning-resources)
 
 
 
