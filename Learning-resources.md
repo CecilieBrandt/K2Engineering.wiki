@@ -1,0 +1,1 @@
+[Brandt-Olsen, C.: 2016, 'Calibrated Modelling of Form-Active Structures'. Master of Science in Architectural Engineering, The Technical University of Denmark](http://www.ceciliebrandt.com/cases/calibrated-modelling-of-form-active-structures/)
